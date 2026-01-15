@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primeiro commit - Windows Optimizer"
+git branch -M main
+git remote add origin https://github.com/arthr153-max/windows-optimizer-site.git
+git push -u origin main
